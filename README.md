@@ -1,15 +1,37 @@
-# TechStore v2
-A responsive electronics storefront built with React and Vite. Includes search, category and product filters, a shopping cart, favorites, dark mode and local storage. All catalog data and checkout interactions are demonstrations.
+# TechStore v2 — React storefront
+An interactive, responsive electronics storefront built with React, Vite, and plain CSS.
 
-## Develop
+## Run locally
+Requires a Node.js version supported by Vite 7 (20.19+ or 22.12+).
 ```sh
 npm ci
 npm run dev
 ```
+Open the URL printed by Vite.
+
+## Project structure
+- `index.html`: HTML entry point
+- `src/main.jsx`: React bootstrap and global styles
+- `src/App.jsx`: composition and coordination of page state
+- `src/components/`: separate UI components for header, hero, filters, cards and cart
+- `src/hooks/`: cart logic, catalog filters and persistent state
+- `src/data/`: product catalog
+- `src/utils/`: currency formatting
+- `src/styles/`: CSS
+- `src/assets/images/`: product images
+- `dist/index.html`: standalone production demo (generated, not the source)
+
+## Tests
+
+Run `npm test` to verify catalog filtering and cart calculations.
 
 ## Build
 ```sh
 npm run build
 ```
 
-The self-contained build is at dist/index.html. Open it directly in a modern browser for a standalone preview.
+Open `dist/index.html` directly for the self-contained preview, or use `npm run preview`.
+
+## Features
+Search, category and price filters, stock filters, sorting, wishlist, shopping bag, dark mode and local storage.
+All products, prices and checkout interactions are fictional demonstrations. No payments, real orders, or backend are connected.
