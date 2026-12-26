@@ -2,12 +2,14 @@
   box-sizing: border-box;
 }
 .store {
-  --bg: white;
-  --fg: #171722;
-  --muted: #696978;
-  --edge: #e5e5ed;
-  --soft: #f5f6fa;
-  --accent: #5836dc;
+  --bg: #fffdf9;
+  --fg: #38271e;
+  --muted: #765f50;
+  --edge: #e9dfd5;
+  --soft: #f6efe8;
+  --accent: #ad4624;
+  --brand-brown: #3e2a1e;
+  --brand-copper: #ad4624;
   color: var(--fg);
   background: var(--bg);
   font:
@@ -16,12 +18,12 @@
   min-height: 100vh;
 }
 .store.dark {
-  --bg: #14141e;
-  --fg: white;
-  --muted: #c0c1d0;
-  --edge: #373748;
-  --soft: #252536;
-  --accent: #b4a7ff;
+  --bg: #271d18;
+  --fg: #f9f0e7;
+  --muted: #d5c2b4;
+  --edge: #524035;
+  --soft: #382b23;
+  --accent: #ffb48e;
   color-scheme: dark;
 }
 h1,
@@ -93,7 +95,7 @@ nav {
 }
 .promo {
   justify-content: center;
-  background: #191828;
+  background: var(--brand-brown);
   color: #fff;
   padding: 7px;
   font-size: 12px;
@@ -105,7 +107,7 @@ nav {
   height: 17px;
 }
 .promo span {
-  color: #bbabff;
+  color: #f3bb91;
 }
 .head {
   height: 83px;
@@ -124,7 +126,7 @@ nav {
   width: 31px;
   height: 29px;
   display: inline-block;
-  background: linear-gradient(120deg, #8668ff, #4925c3);
+  background: linear-gradient(120deg, #d87a45, #99411f);
   clip-path: polygon(
     0 0,
     100% 0,
@@ -165,7 +167,7 @@ nav {
   min-width: 30px;
 }
 .actions b {
-  background: #6343ea;
+  background: var(--brand-copper);
   color: #fff;
   border-radius: 20px;
   min-width: 21px;
@@ -210,18 +212,18 @@ nav svg,
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(ellipse at 82% 100%, #b5a2ff, transparent 58%),
-    linear-gradient(118deg, #f1efff, #d5caff);
+    radial-gradient(ellipse at 82% 100%, #dba67e, transparent 58%),
+    linear-gradient(118deg, #fcf3e8, #e8c6a9);
   height: clamp(290px, 26vw, 355px);
-  color: #17142e;
+  color: #392719;
   display: flex;
   align-items: center;
 }
 .slide1 {
-  background: linear-gradient(120deg, #eef9ff, #abcfff);
+  background: linear-gradient(120deg, #f7f1e4, #c7ab8e);
 }
 .slide2 {
-  background: linear-gradient(120deg, #fff3e9, #ffc599);
+  background: linear-gradient(120deg, #fff0e4, #eab795);
 }
 .copy {
   margin-left: 6%;
@@ -233,7 +235,7 @@ nav svg,
   letter-spacing: 0.15em;
   font-weight: 800;
   text-transform: uppercase;
-  color: #493985;
+  color: #874326;
 }
 h1 {
   font-size: clamp(36px, 4.6vw, 63px);
@@ -261,7 +263,7 @@ h1 {
   }
 }
 .primary {
-  background: #1b192d;
+  background: var(--brand-brown);
   color: white;
   border-radius: 35px;
   padding: 13px 23px;
@@ -269,7 +271,7 @@ h1 {
 }
 .primary:hover,
 .primary.wide {
-  background: #5936dc;
+  background: var(--brand-copper);
   color: white;
 }
 .dots,
@@ -293,7 +295,7 @@ h1 {
 }
 .arrows button {
   background: #ffffffc9;
-  color: #181727;
+  color: #392719;
 }
 .dots {
   left: 50%;
@@ -307,11 +309,11 @@ h1 {
   width: 7px;
   height: 7px;
   border-radius: 5px;
-  background: #88819f;
+  background: #9e7e69;
 }
 .dots button[aria-pressed="true"]:before {
   width: 24px;
-  background: #19192b;
+  background: var(--brand-brown);
 }
 .tools {
   margin: 28px 0 20px;
@@ -366,7 +368,7 @@ article {
   width: 100%;
   display: flex;
   aspect-ratio: 1.26;
-  background: #f6f6f9;
+  background: #f7f1eb;
 }
 .photo img,
 .detail img {
@@ -387,7 +389,7 @@ article {
 .heart {
   right: 12px;
   background: white;
-  color: #1b1b2b;
+  color: #3a2920;
   width: 33px;
   height: 33px;
 }
@@ -400,7 +402,7 @@ article {
 }
 .tag {
   left: 12px;
-  background: #231f33;
+  background: #493429;
   color: white;
   padding: 4px 9px;
   border-radius: 12px;
@@ -426,7 +428,7 @@ strong {
   color: var(--accent);
 }
 .add:enabled:hover {
-  background: #5735da;
+  background: var(--brand-copper);
   color: white;
 }
 footer,
@@ -448,7 +450,7 @@ dialog {
   padding: 0 22px 30px;
 }
 dialog::backdrop {
-  background: #120e276e;
+  background: #2f1e156e;
   backdrop-filter: blur(4px);
 }
 .bar {
@@ -466,7 +468,7 @@ dialog::backdrop {
   display: grid;
   place-items: center;
   position: relative;
-  background: #f6f6f9;
+  background: #f7f1eb;
   margin-top: 22px;
   border-radius: 18px;
   height: 280px;
