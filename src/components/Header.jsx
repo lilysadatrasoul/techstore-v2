@@ -20,7 +20,7 @@ export default function Header({ dark, query, isWishlist, wishlistCount, cartCou
             className="brand"
             onClick={onReset}
           >
-            <i />
+            <i aria-hidden="true" />
             Tech<span>Store</span>
           </button>
           <label className="search">
@@ -28,13 +28,13 @@ export default function Header({ dark, query, isWishlist, wishlistCount, cartCou
             <input
               type="search"
               aria-label="Search products"
-              placeholder="Search products and accessories"
+              placeholder="Search products"
               value={query}
               onChange={(e) => onSearch(e.target.value)}
             />
           </label>
           <div className="actions">
-            <button aria-label="Toggle theme" onClick={onToggleTheme}>
+            <button aria-label="Toggle theme" aria-pressed={dark} onClick={onToggleTheme}>
               {dark ? <Sun /> : <Moon />}
             </button>
             <button
@@ -47,16 +47,17 @@ export default function Header({ dark, query, isWishlist, wishlistCount, cartCou
             </button>
             <button
               className="bag"
-              aria-label="Open shopping bag"
+              aria-label="Open shopping bag" aria-describedby="bag-count"
               onClick={onOpenCart}
             >
               <ShoppingBag />
-              <span>Bag</span>
-              <b>{cartCount}</b>
+              <span className="bag-label">Bag</span>
+              <b aria-hidden="true">{cartCount}</b>
+              <span className="sr-only" id="bag-count">{cartCount} items</span>
             </button>
           </div>
         </div>
-        <nav className="wrap">
+        <nav className="wrap" aria-label="Product categories">
           {categories.map((x, i) => {
             const Icon = icons[i];
             return (

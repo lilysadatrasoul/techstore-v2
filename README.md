@@ -35,3 +35,9 @@ Open `dist/index.html` directly for the self-contained preview, or use `npm run 
 ## Features
 Search, category and price filters, stock filters, sorting, wishlist, shopping bag, dark mode and local storage.
 All products, prices and checkout interactions are fictional demonstrations. No payments, real orders, or backend are connected.
+
+## Interface design
+The espresso/copper palette uses separate design tokens in `src/styles/tokens.css`.
+The storefront uses a restrained, product-led hero, consistent control sizes, visible keyboard focus,
+responsive cards with specifications, and live cart totals. Price-range errors and empty results are
+handled explicitly. Checkout remains a local demo; no simulated loading or fabricated customer claims.

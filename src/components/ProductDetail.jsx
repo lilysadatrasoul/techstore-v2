@@ -6,7 +6,7 @@ export default function ProductDetail({ product, liked, onToggleFavorite, onAdd 
   return (
     <>
       <div className="detail">
-        <img src={product.img} alt={product.type} />
+        <img src={product.img} alt={product.name} />
         <FavoriteButton product={product} liked={liked} onToggle={onToggleFavorite} />
       </div>
       <h3>{money(product.price)}</h3>
